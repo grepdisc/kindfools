@@ -10,13 +10,14 @@ Kind Fools, a program of [Community Canvases](https://communitycanvases.org/), p
 
 ## Upcoming workshops
 
-- *Tuesday, October 6th 4:30pm-5:45pm* WRITE ON! at the Social Hall in Buffalo State's Student Union as part of their **[
-Anne Frank Project's](https://www.annefrankproject.com/social-justice-festival)**
-Social Justice Festival [Sign Up](/signups/writeon20261006/){: .btn .btn--success}
+- *Monday, October 26th 4:30pm-7:00pm* WRITE ON!
+  at Roswell Park's Broadview Community Outreach and Engagement Center
+  at 907 Michigan Ave, Buffalo, NY 14203. Everyone is welcome. [Sign Up](
+  /signups/writeon20261026/){: .btn .btn--success}
 
 
 - **The Moral Imperative 2026** - book release and celebration 1pm to 3pm Saturday, July 18, 2026
-   [Details](https://communitycanvases.org/moralimperative/){: .btn .btn--success}<br>
+   [Details](https://communitycanvases.org/moralimperative/){: .btn .btn--info}<br>
 
 - Direct Message -  a series of community workshops about collectively reclaiming our creative voices.
     Participants will engage through poems and paintings in rich open-ended exchange with neighbors,
@@ -24,7 +25,7 @@ Social Justice Festival [Sign Up](/signups/writeon20261006/){: .btn .btn--succes
     Applications are currently closed for this project by WNY figurative artist Claire Connolly in
     collaboration with Community Canvases with the support of Art Services Inc. and Fitz Books.
     [Details](
-        https://www.clairemconnolly.com/directmessage){: .btn .btn--success}<br>
+        https://www.clairemconnolly.com/directmessage){: .btn .btn--info}<br>
 
 {% comment %}
 
@@ -287,6 +288,7 @@ WRITE ON workshops as part of WRITE ON - Home are supported by [Art Services, In
 - Thursday, August 13, 2026 WRITE ON! at the Frank E. Merriweather Library
 - Tuesday, August 25th WRITE ON! at NAMI Buffalo & WNY
 - Tuesday, September 22nd WRITE ON! at the Unitarian Universalist Church of Buffalo
+- Tuesday, October 6th WRITE ON! at the [Anne Frank Project's](https://www.annefrankproject.com/social-justice-festival)
 
 
 
