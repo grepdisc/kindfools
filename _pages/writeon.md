@@ -10,18 +10,23 @@ Kind Fools, a program of [Community Canvases](https://communitycanvases.org/), p
 
 ## Upcoming workshops
 
-- *Monday, October 26th 4:30pm-7:00pm* WRITE ON!
-  at Roswell Park's Broadview Community Outreach and Engagement Center
-  at 907 Michigan Ave, Buffalo, NY 14203. Everyone is welcome. [Sign Up](
-  /signups/writeon20261026/){: .btn .btn--success}
+- *Tuesday, November 24, 2026 from 6:00pm-8:30pm* WRITE ON at [
+    King Urban Life Center](https://www.kingurbanlifecenter.org)
+    [Sign Up](/signups/writeon20261124/){: .btn .btn--success}
+
+- *Thursday, December 3, 2026 from 1:00pm-3:30pm* WRITE ON at
+    the Frank E. Merriweather Library
+    [Sign Up](/signups/writeon20261203/){: .btn .btn--success}
 
 
-- **The Moral Imperative 2026** - book release and celebration 1pm to 3pm Saturday, July 18, 2026
+## Recent Projects
+
+- **The Moral Imperative 2026** 
    [Details](https://communitycanvases.org/moralimperative/){: .btn .btn--info}<br>
 
 - Direct Message -  a series of community workshops about collectively reclaiming our creative voices.
-    Participants will engage through poems and paintings in rich open-ended exchange with neighbors,
-    producing poems in WRITE ON-inspired workshops that will help shape a series of paintings.
+    Participants engaged through poems and paintings in rich open-ended exchange with neighbors,
+    producing poems in WRITE ON-inspired workshops that helped shape a series of paintings.
     Applications are currently closed for this project by WNY figurative artist Claire Connolly in
     collaboration with Community Canvases with the support of Art Services Inc. and Fitz Books.
     [Details](
@@ -289,6 +294,9 @@ WRITE ON workshops as part of WRITE ON - Home are supported by [Art Services, In
 - Tuesday, August 25th WRITE ON! at NAMI Buffalo & WNY
 - Tuesday, September 22nd WRITE ON! at the Unitarian Universalist Church of Buffalo
 - Tuesday, October 6th WRITE ON! at the [Anne Frank Project's](https://www.annefrankproject.com/social-justice-festival)
+- Monday, October 26, 2026 WRITE ON!
+  at Roswell Park's Broadview Community Outreach and Engagement Center
+
 
 
 

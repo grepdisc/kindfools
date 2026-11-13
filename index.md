@@ -17,18 +17,21 @@ all_posts:
 # Upcoming Events
 {: .text-center}
 
-WRITE ON! *Monday, October 26th 4:30pm-7:00pm*
-  at 907 Michigan Ave [Sign Up/Info](/writeon/){: .btn .btn--success}<br>
+The Home Within - 6pm November 18th at the Burchfield Penney Art Center [Details](
+    https://www.facebook.com/events/1650566079907528/){: .btn .btn--success .btn--large}<br>
+Community Swing 6:30pm November 18th with Patti Parks
+    [Details](
+    https://www.facebook.com/communityswing){: .btn .btn--success}<br>
+WRITE ON! *Tuesday, November 24th 6:00pm-8:30pm*
+  at the King Urban Life Center [Sign Up/Info](/writeon/){: .btn .btn--success}<br>
+WRITE ON! *Thursday,December 3rd 1:00pm-3:30pm*
+  at the Merriweather Library [Sign Up/Info](/writeon/){: .btn .btn--success}<br>
 Kind Fools' **WRITE ON - Home** - writing in your preferred language
     [Details](https://communitycanvases.org/home/){: .btn .btn--success}<br>
-WNY Trash Mob!'s Party in the Park
-    [Details](https://communitycanvases.org/events/partyinthepark2026/){: .btn .btn--info}<br>
 **The Moral Imperative 2026** celebration at Fitz Books 1pm July 18th
    [Details](https://communitycanvases.org/moralimperative/){: .btn .btn--info}<br>
 Our partner - Recovery Stories [Info/Sign-up](
     https://communitycanvases.org/recoverystories/){: .btn .btn--info}<br>
-WNY Trash Mob's Earth Day Clean Up Challenge 2026 [Details](
-   https://communitycanvases.org/earthday2026/){: .btn .btn--success}<br>
 Community Swing 6pm to 9pm every Wednesday [Details](
     https://www.facebook.com/communityswing){: .btn .btn--info}<br>
 All Community Canvases [Events](
