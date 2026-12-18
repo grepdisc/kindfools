@@ -17,18 +17,15 @@ all_posts:
 # Upcoming Events
 {: .text-center}
 
-The Home Within - 6pm November 18th at the Burchfield Penney Art Center [Details](
-    https://www.facebook.com/events/1650566079907528/){: .btn .btn--success .btn--large}<br>
-Community Swing 6:30pm November 18th with Patti Parks
-    [Details](
-    https://www.facebook.com/communityswing){: .btn .btn--success}<br>
-WRITE ON! *Tuesday, November 24th 6:00pm-8:30pm*
-  at the King Urban Life Center [Sign Up/Info](/writeon/){: .btn .btn--success}<br>
-WRITE ON! *Thursday,December 3rd 1:00pm-3:30pm*
+**Please support our annual appeal** [Donate This Week](https://communitycanvases.org/donate/
+    ){: .btn .btn--success .btn--large}<br>
+WRITE ON! *Thursday, January 21st 1:00pm-3:30pm*
   at the Merriweather Library [Sign Up/Info](/writeon/){: .btn .btn--success}<br>
 Kind Fools' **WRITE ON - Home** - writing in your preferred language
-    [Details](https://communitycanvases.org/home/){: .btn .btn--success}<br>
-**The Moral Imperative 2026** celebration at Fitz Books 1pm July 18th
+    [Details](https://communitycanvases.org/home/){: .btn .btn--info}<br>
+Thank you for joining us at The Home Within [Details](
+    https://www.facebook.com/events/1650566079907528/){: .btn .btn--info}<br>
+**The Moral Imperative** 
    [Details](https://communitycanvases.org/moralimperative/){: .btn .btn--info}<br>
 Our partner - Recovery Stories [Info/Sign-up](
     https://communitycanvases.org/recoverystories/){: .btn .btn--info}<br>
@@ -39,6 +36,9 @@ https://communitycanvases.org/events/){: .btn .btn--info}
 {: .notice--info .maxwidthbox .align-center}
 
 {% comment %}
+Community Swing 6:30pm November 18th with Patti Parks
+    [Details](
+    https://www.facebook.com/communityswing){: .btn .btn--success}<br>
 Band Together for Food raised almost $2,000 for Journey's End. Thanks!!!
     [Details](
         https://www.facebook.com/events/1144182281198731

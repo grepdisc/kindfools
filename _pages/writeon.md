@@ -10,14 +10,9 @@ Kind Fools, a program of [Community Canvases](https://communitycanvases.org/), p
 
 ## Upcoming workshops
 
-- *Tuesday, November 24, 2026 from 6:00pm-8:30pm* WRITE ON at [
-    King Urban Life Center](https://www.kingurbanlifecenter.org)
-    [Sign Up](/signups/writeon20261124/){: .btn .btn--success}
-
-- *Thursday, December 3, 2026 from 1:00pm-3:30pm* WRITE ON at
+- *Thursday, January 21, 2027 from 1:00pm-3:30pm* WRITE ON! at
     the Frank E. Merriweather Library
-    [Sign Up](/signups/writeon20261203/){: .btn .btn--success}
-
+    [Sign Up](/signups/writeon20270121/){: .btn .btn--success}
 
 ## Recent Projects
 
@@ -296,6 +291,12 @@ WRITE ON workshops as part of WRITE ON - Home are supported by [Art Services, In
 - Tuesday, October 6th WRITE ON! at the [Anne Frank Project's](https://www.annefrankproject.com/social-justice-festival)
 - Monday, October 26, 2026 WRITE ON!
   at Roswell Park's Broadview Community Outreach and Engagement Center
+- Tuesday, November 24, 2026 WRITE ON - Home at [
+    King Urban Life Center](https://www.kingurbanlifecenter.org)
+- Thursday, December 3, 2026 WRITE ON! at
+    the Frank E. Merriweather Library
+
+
 
 
 
