@@ -27,8 +27,8 @@ Thank you for joining us at The Home Within [Details](
     https://www.facebook.com/events/1650566079907528/){: .btn .btn--info}<br>
 **The Moral Imperative** 
    [Details](https://communitycanvases.org/moralimperative/){: .btn .btn--info}<br>
-Our partner - Recovery Stories [Info/Sign-up](
-    https://communitycanvases.org/recoverystories/){: .btn .btn--info}<br>
+Our partner - Recovery Stories on January 11th at 5pm [Info/Sign-up](
+    https://communitycanvases.org/recoverystories/){: .btn .btn--success}<br>
 Community Swing 6pm to 9pm every Wednesday [Details](
     https://www.facebook.com/communityswing){: .btn .btn--info}<br>
 All Community Canvases [Events](
